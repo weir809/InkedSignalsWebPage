@@ -1,0 +1,106 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: http://inkedsignals.com/
+Subject: Updated Layout
+Date: Wed, 18 Feb 2026 22:10:10 +0000
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--X0VQlkBxjQ0nl5YHgwFLfKWnDWmAwXbNRYBl3hxPQo----"
+
+
+------MultipartBoundary--X0VQlkBxjQ0nl5YHgwFLfKWnDWmAwXbNRYBl3hxPQo----
+Content-Type: text/html
+Content-ID: <frame-0D0AED31BDBCF94E31E01651246BB847@mhtml.blink>
+Content-Transfer-Encoding: binary
+Content-Location: http://inkedsignals.com/
+
+<!DOCTYPE html><html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><link rel="stylesheet" type="text/css" href="cid:css-0748e165-287d-4b76-b8d0-c4d467e5a2ad@mhtml.blink" />
+    
+    <title>Updated Layout</title>
+    
+</head>
+<body>
+
+    <!-- Top logo -->
+    <div class="logo-section">
+        <img src="http://inkedsignals.com/logo.png" alt="Logo">
+    </div>
+
+    <!-- Navigation -->
+    <div class="nav-section">
+        <div class="nav-content">
+            <div class="circle-image">
+                <img src="http://inkedsignals.com/circle.png" alt="Circle Logo">
+            </div>
+
+            <div class="nav-buttons">
+                <a href="http://inkedsignals.com/home.html"><button>Home</button></a>
+                <a href="http://inkedsignals.com/archive.html"><button>Archive</button></a>
+                <a href="http://inkedsignals.com/about.html"><button>About Us</button></a>
+                <a href="http://inkedsignals.com/socials.html"><button>Socials</button></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- SAMPLE TEXT SECTION (INSET, DOES NOT COVER BLUE BANNERS) -->
+    <div class="content-with-banners">
+        <div class="blue-ribbon"></div>
+
+        <div class="text-under-nav">
+            Sample text, type here
+        </div>
+
+        <div class="blue-ribbon"></div>
+    </div>
+
+    <!-- LOWER CONTENT WITH SIDE BANNERS -->
+    <div class="lower-section">
+        <div class="blue-ribbon"></div>
+
+        <div class="main-content">
+            <!-- More content can go here -->
+        </div>
+
+        <div class="blue-ribbon"></div>
+    </div>
+
+
+
+</body></html>
+------MultipartBoundary--X0VQlkBxjQ0nl5YHgwFLfKWnDWmAwXbNRYBl3hxPQo----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-0748e165-287d-4b76-b8d0-c4d467e5a2ad@mhtml.blink
+
+@charset "utf-8";
+
+body { margin: 0px; font-family: Arial, Helvetica, sans-serif; }
+
+.logo-section { height: 20vh; display: flex; align-items: center; padding-left: 30px; background-color: rgb(244, 244, 244); }
+
+.logo-section img { max-height: 80%; }
+
+.nav-section { background-color: rgb(11, 31, 58); padding: 20px 0px; }
+
+.nav-content { display: flex; align-items: center; gap: 25px; padding-left: 40px; }
+
+.circle-image { width: 90px; height: 90px; border-radius: 50%; overflow: hidden; border: 3px solid white; background-color: white; }
+
+.circle-image img { width: 100%; height: 100%; object-fit: cover; }
+
+.nav-buttons a { text-decoration: none; margin-right: 8px; }
+
+.nav-buttons button { padding: 10px 18px; border: none; border-radius: 6px; cursor: pointer; font-size: 14px; background-color: white; color: rgb(11, 31, 58); font-weight: bold; }
+
+.nav-buttons button:hover { background-color: rgb(230, 230, 230); }
+
+.content-with-banners { display: flex; }
+
+.blue-ribbon { width: 70px; background-color: rgb(11, 31, 58); flex-shrink: 0; }
+
+.text-under-nav { flex: 1 1 0%; background-color: rgb(250, 250, 250); padding: 30px 40px; font-size: 16px; color: rgb(51, 51, 51); }
+
+.lower-section { display: flex; min-height: calc(-220px + 80vh); }
+
+.main-content { flex: 1 1 0%; background-color: rgb(250, 250, 250); padding: 20px; }
+------MultipartBoundary--X0VQlkBxjQ0nl5YHgwFLfKWnDWmAwXbNRYBl3hxPQo------
